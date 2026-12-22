@@ -1,0 +1,6 @@
+langgraph-supervisor==0.0.30
+langgraph-prebuilt==1.0.8
+mlflow[databricks]
+databricks-langchain
+databricks-agents
+uv
